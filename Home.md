@@ -1,0 +1,1 @@
+Dies ist das zentrale Wiki für alle versiegelten Module, Governance-Schichten und UI-Komponenten von BlockGoldCoin. Hier dokumentierst du Roadmaps, OrbitPhasen, Staking-Strategien, Node-Voting und SAFEARTH-Integration — mythosrein, auditfähig und exportbereit.
